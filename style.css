@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(87, 84, 84);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(253, 252, 252);
+    text-align: center;
+}
+a{
+    all: unset;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+a:hover{
+    color:rgb(47, 47, 48);
+}
+
+table{
+    margin: 0 auto;
+}
+ul{
+    list-style-type: none;
+}
+button{
+    background-color: black;
+    color: white;
+    border: none;
+    margin: 5px;
+    padding: 10px;
+}
